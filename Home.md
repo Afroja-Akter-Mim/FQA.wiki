@@ -127,8 +127,8 @@ This page provides answers to frequently asked questions and guidance on trouble
 ---
 
 ## 3️⃣ Quick Troubleshooting Tips
-- Check permissions first: Ensure your role allows access to the feature.
-- Verify system status: Confirm APIs, database, and notifications are running; review logs if self-hosted.
-- Keep tools updated: Use the latest browser or mobile app version.
-- Consult resources: Refer to this Wiki or SOPs before reporting issues.
-- Contact support: Reach out to Admin or IT if the problem persists.
+- **Check permissions first:** Ensure your role allows access to the feature.
+- **Verify system status:** Confirm APIs, database, and notifications are running; review logs if self-hosted.
+- **Keep tools updated:** Use the latest browser or mobile app version.
+- **Consult resources:** Refer to this Wiki or SOPs before reporting issues.
+- **Contact support:** Reach out to Admin or IT if the problem persists.
