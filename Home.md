@@ -1,9 +1,9 @@
-Title: EMP Wiki – FAQ & Troubleshooting
+#**Title: EMP Wiki – FAQ & Troubleshooting**
 
-Introduction:
+**Introduction:**
 This page provides answers to frequently asked questions and guidance on troubleshooting common issues while using EMP.
 
-1️⃣** Frequently Asked Questions (FAQ):**
+**1️⃣** Frequently Asked Questions (FAQ):****
 - **Q1: How do I reset my password?**
   - Click “Reset Password” on the login page.
   - Enter your registered email to receive a reset link.
@@ -32,11 +32,11 @@ This page provides answers to frequently asked questions and guidance on trouble
 - **Q8: Can EMP integrate with other systems?**
   - Yes, via REST or GraphQL APIs for payroll, HR, and other integrations.
   - Some setups require admin configuration.
--** Q9: What is the difference between EMP Open Source and EMP Cloud?**
+-**** Q9: What is the difference between EMP Open Source and EMP Cloud?****
   - Open Source: Self-hosted, single-tenant, customizable, free.
   - Cloud: Managed, multi-tenant, subscription-based, advanced features.
   - For full comparison, refer to Open Source vs EMP Cloud.
--** Q10: How is performance measured?**
+-**** Q10: How is performance measured?****
   - Performance is measured by outcomes and task completion, not by activity or time spent.
   - Key factors: task completion, quality of work, contribution to goals, and consistency.
 - **Q11: What if something feels unclear?**
