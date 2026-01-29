@@ -1,9 +1,3 @@
-I want to create a **GitHub Wiki page** for EMP with the following content. 
-Please generate it in **clean Markdown format** ready to paste into GitHub Wiki. 
-**Do not remove or omit any content**, keep everything exactly as provided, including headings, numbered FAQ, troubleshooting sections, and tips. 
-
-Content to include:
-
 Title: EMP Wiki – FAQ & Troubleshooting
 
 Introduction:
